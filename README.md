@@ -1,10 +1,10 @@
-# 🤖 Multi-Agent Autonomous Research System
+# Multi-Agent Autonomous Research System
 
 An AI-powered research assistant built with **LangChain**, **OpenAI**, **Tavily**, and **Streamlit**. Given any topic, a team of specialized AI agents collaborates to search the web, read source pages, draft a factual report, critique it, and revise it into a polished final document.
 
 ---
 
-## ✨ Key Features
+## Key Features
 
 - **Autonomous 5-Step Pipeline**: Separates searching, reading, writing, reviewing, and revising into dedicated steps.
 - **Live Web Search & Scraping**: Uses Tavily for web search and BeautifulSoup for extracting clean text from web pages.
@@ -14,7 +14,7 @@ An AI-powered research assistant built with **LangChain**, **OpenAI**, **Tavily*
 
 ---
 
-## 🔄 How It Works
+## How It Works
 
 ```mermaid
 flowchart LR
@@ -33,7 +33,7 @@ flowchart LR
 
 ---
 
-## 📁 Project Structure
+## Project Structure
 
 | File | Description |
 | :--- | :--- |
@@ -45,7 +45,7 @@ flowchart LR
 
 ---
 
-## 🛠️ Tech Stack
+## Tech Stack
 
 - **LLM & Orchestration**: LangChain (`langchain`, `langchain-openai`, `langchain-core`, `langchain-community`)
 - **Search API**: Tavily (`tavily-python`)
@@ -55,7 +55,7 @@ flowchart LR
 
 ---
 
-## 🚀 Getting Started
+## Getting Started
 
 ### 1. Clone the Repository
 
@@ -101,7 +101,7 @@ TAVILY_API_KEY=your_tavily_api_key_here
 
 ---
 
-## ▶️ Usage
+## Usage
 
 ### Option 1: Run the Streamlit Web App (Recommended)
 
